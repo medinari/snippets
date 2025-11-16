@@ -1,6 +1,6 @@
 # -*- mode: snippet -*-
 # name: pythonenv__elisp_new_pythonenv
-# key: pythonenv
+# key: #pythonenv
 # --
 #+begin_src emacs-lisp
   ;;;~ create a python environment '$1' if it not exists
