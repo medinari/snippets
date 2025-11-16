@@ -1,0 +1,22 @@
+# -*- mode: snippet -*-
+# name: #chatgpt__org_text_chatgpt_advance_questions
+# key: #chatgpt
+# --
+*Request for Document Structure and Content Guidelines*
+
+1. *Document Format*: Please create a non-indented Emacs Org document that includes explanations for the specified topics. Ensure that each topic is explained thoroughly and supplemented with multiple examples for clarity.
+
+2. *Question Section*:
+   - Include a dedicated section containing multiple questions.
+   - Each question should be followed by a Python code block formatted as follows:
+     - A comment line containing the text `# your code here`.
+     - A blank line beneath the comment, where I can input my solution.
+     - A subsequent Python code block to verify if the solution I provide is correct. This test block should output a message indicating whether the test has been passed or not.
+
+3. *Difficulty Progression*: Arrange the questions in the section from easiest to most challenging to allow for gradual progression.
+
+4. *Code Block Integrity*:
+   - Ensure that all Python code is properly formatted with an indentation of *2 spaces* instead of the conventional 4 spaces.
+   - If any Python code block is split across messages, provide the complete code block in the following message to maintain continuity.
+
+5. *Topic Separation*: In the output, split topics across messages while ensuring that no Python code blocks are broken up. If a split is unavoidable, resend the entire relevant code block in the next response.

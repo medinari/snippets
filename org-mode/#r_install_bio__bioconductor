@@ -1,0 +1,12 @@
+# -*- mode: snippet -*-
+# name: #r_install_bio__bioconductor
+# key: #r_install_bio
+# --
+#+begin_src R
+options(repos = c(CRAN = \"https://cran.r-project.org\"))
+
+if (!requireNamespace(\"BiocManager\", quietly = TRUE))
+    install.packages(\"BiocManager\")
+
+BiocManager::install(\"Biostrings\")
+#+end_src

@@ -1,0 +1,5 @@
+# -*- mode: snippet -*-
+# name: #chatgptshort__org_text
+# key: #chatgptshort
+# --
+please provide a non indented emacs org document with the explanations of these topics and also provide multiple examples and then make a section of multiple questions. Each question must be followed by a python chunk of code which must contain a comment \"# your code here\" follow by an empty line (where i should try to solve the question so please do not provide the answer) followed by a code to test if the code that i will introduce to solve the question was right or not so it should show a meesage if it passed the tests or not. please the section of multiple questions must be from easy to difficult. please split the topics in your chat without split chunks of python code. if a chunk of code get splitted during your response of the chat, please provide the chunk of python code complete again in your next message. all python code must be indented 2 spaces instead of 4.

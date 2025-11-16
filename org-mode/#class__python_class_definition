@@ -1,0 +1,11 @@
+# -*- mode: snippet -*-
+# name: #class__python_class_definition
+# key: #class
+# --
+class ${1:ClassName}(${2:BaseClass}):
+    """
+    ${3:Documentation for the class.}
+    """
+    def __init__(self, ${4:args}):
+        ${5:super().__init__(${6:args})}
+        $0

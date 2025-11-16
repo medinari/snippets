@@ -1,0 +1,43 @@
+# -*- mode: snippet -*-
+# name: #ann_annotated_bibliography 
+# key: #ann
+# --
+#+TITLE: My Annotated Bibliography
+#+AUTHOR: Ricardo
+#+DATE: 2025-10-05
+#+EMAIL: raom2004@gmail.com
+#+LANGUAGE: en
+# LATEX GLOBAL CONFIGURATION
+#+OPTIONS: <:nil c:nil todo:nil H:4 num:t toc:t author:t title:t
+#+LATEX_CLASS_OPTIONS: [12pt]
+# LINK BIB CITATIONS
+#+BIBLIOGRAPHY: refs.bib
+# CITATION HEADERS
+#+CITE_EXPORT: biblatex
+# BIBLIOGRAPHY HEADERS
+#+LATEX_HEADER: \usepackage[backend=biber,natbib=true,style=apa]{biblatex}
+#+LATEX_HEADER: \addbibresource{./refs.bib}
+# hotfix: avoid duplicate reference 
+#+LATEX_HEADER: \defbibheading{bibliography}[\refname]{}
+# ORG BABEL CODE BLOCKS CONFIGURATION
+#+PROPERTY: header-args:bibtex :exports none :tangle refs.bib
+# LOAD EXTERNAL ORG CONFIG: for (1) latex rendering and (2) code rendering (linting)
+#+SETUPFILE: d:/Projects/latex-themes/global/theme-basic5.org
+#+SETUPFILE: d:/Projects/latex-themes/code-specific/code-theme8-tokio-night-storm.org
+
+* Research Area or Topic
+** Subtopic or Method
+*** Paper Title (Year)
+#+begin_src bibtex
+@article{zhu2017CycleGAN,
+  title        = {Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks},
+  author       = {Zhu, Jun-Yan and Park, Taesung and Isola, Phillip and Efros, Alexei A},
+  booktitle    = {International Conference on Computer Vision (ICCV)},
+  year         = {2017},
+  keywords     = {GANs, computer vision}
+}
+#+end_src
+text example and citations example [cite:@zhu2017CycleGAN], red color means references or bib file not available.  But the red color dissapears after tangle the bibtex code blocks.  
+
+* References
+#+latex: \printbibliography

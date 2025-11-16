@@ -1,0 +1,10 @@
+# -*- mode: snippet -*-
+# name: #errorraise_try_except_raise
+# key: #errorraise
+# --
+try:
+    raise NameError(${1:'HiThere}')
+except NameError:
+    print(${2:'An exception flew by!'})
+    raise
+$0

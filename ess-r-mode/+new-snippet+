@@ -1,0 +1,5 @@
+# -*- mode: snippet -*-
+# name: #rm_Rscript_command_to_remove_all_environment_variables
+# key: #rm
+# --
+rm(list=ls())

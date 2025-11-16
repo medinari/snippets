@@ -1,0 +1,12 @@
+# key: #sto
+# name: #org-header-for-latex-to-pdf-export
+# --
+#+TITLE: $1
+#+AUTHOR: `(format "%s" user-full-name)`
+#+DATE: `(format-time-string "<%F %a>")`
+#+CREATOR: `(format "Emacs %s (Org mode %s)" (caddr (split-string (emacs-version)))(org-version))`
+#+OPTIONS: toc:nil num:nil title:nil author:nil
+#+SETUPFILE: d:/Projects/latex-themes/global/theme-basic5.org
+#+SETUPFILE: d:/Projects/latex-themes/code-specific/code-theme4.org
+#+LATEX_COMPILER: xelatex
+#+PROPERTY: header-args:python :results output

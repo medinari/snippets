@@ -1,0 +1,7 @@
+# -*- mode: snippet -*-
+# name: codechunkpython
+# key: #p
+# --
+\`\`\`\{python\}
+$0
+\`\`\`

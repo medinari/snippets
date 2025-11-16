@@ -1,0 +1,12 @@
+# -*- mode: snippet -*-
+# name: #errorindex_try_except
+# key: #errorindex
+# --
+def func1():
+  try:
+    result = "Hello" + 5  # Can't add string and integer
+  except TypeError as ex:
+    print("TypeError was caught!")
+    raise TypeError
+$0
+func1()

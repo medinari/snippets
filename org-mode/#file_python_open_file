@@ -1,0 +1,21 @@
+# -*- mode: snippet -*-
+# name: #FILE_python_open_file
+# key: #FILE
+# --
+from errno import ENOENT, EACCES, EPERM
+
+try:
+  with open(\"${1:document.txt}\"$0) as f:
+    # f.read()                 # read entire file
+    # f.readline()             # read 1 line
+    # f.readlines()            # same as list(f), read all lines of the file in a list
+    # f.write('text to write') # write content into file and return number of characters written
+    # for line in f: print(line, end='')
+    content = f.read()         #
+except IOError as err:
+  if err.errno == ENOENT:
+    print(\"$1 file is missing\")
+  elif err.errno in (EACCES, EPERM):
+    print(\"You are not allowed to read $1\")
+  else:
+    raise

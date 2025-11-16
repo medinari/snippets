@@ -1,0 +1,9 @@
+# key: #csvread
+# name: #csvread_python_csv_read
+# --
+#~ Reading a CSV file:
+import csv
+with open('${1:some.csv}', newline='') as f:
+     reader = csv.reader(f)
+     for row in reader:
+         print(row)

@@ -1,0 +1,11 @@
+# -*- mode: snippet -*-
+# name: #error_python_while_try_except
+# key: #error
+# --
+while True:
+  try:
+    ${1:"your code here"}
+    break
+  except ValueError:
+    ${2:"your error message here"}
+$0

@@ -1,0 +1,11 @@
+# key: #file
+# name: #file
+# --
+`(let ((file-name (read-string "File name: ")))
+   (concat "[[file:"
+           (if (string-match-p "^\\([a-zA-Z]:\\)?/" file-name)
+               file-name
+             (concat "d:/.minimal-emacs.d/projects/notes/metafile/" file-name))
+           "]["
+           file-name
+           "]]"))`

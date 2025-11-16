@@ -1,0 +1,12 @@
+# -*- mode: snippet -*-
+# name: #errorzero_ZeroDivisionError
+# key: #errorzero
+# --
+def ${1:this_fails}():
+    ${2:x = 1/0}
+
+try:
+    ${1}()
+except ZeroDivisionError as err:
+    print('${3:Handling run-time error:}', err)
+$0

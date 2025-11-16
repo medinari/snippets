@@ -1,0 +1,62 @@
+# -*- mode: snippet -*-
+# name: #stb_org_document_header_with_python_venv_setup 
+# key: #stb
+# --
+# DOCUMENT INFO
+#+TITLE: $0
+#+DATE: `(format-time-string "<%F %a>")`
+#+AUTHOR: RA Orbegozo-Medina
+#+EMAIL: orbegozo.medina@gmail.com
+#+CREATOR: `(format "Emacs %s (Org mode %s)" (caddr (split-string (emacs-version)))(org-version))`
+# DOCUMENT GLOBAL OPTIONS
+#+OPTIONS: title:nil date:nil author:nil email:nil creator:nil
+# TABLE OF CONTENTS SETTING
+#+OPTIONS: toc:nil num:nil
+# ADVANCED FORMATING
+#+OPTIONS: raw:nil preamble:t postamble:t tags:nil
+# LATEX SETUP
+#+SETUPFILE: d:/Projects/latex-themes/global/theme-basic3.org
+#+SETUPFILE: d:/Projects/latex-themes/code-specific/code-theme4.org
+#+LATEX_COMPILER: xelatex
+# R STATISTICS SETUP
+#+PROPERTY: header-args:R :session :eval never-export
+#+PROPERTY: repos CRAN=\"https://cloud.r-project.org\"
+# PYTHON SETUP
+#+PROPERTY: header-args:python :results output verbatim
+#+PROPERTY: header-args:python+ :prologe (pyvenv-activate \"C:/Users/raom2/Envs/pubmed_search_env\")
+#+PROPERTY: header-args:python+ :var entrez_email=(getenv \"ENTREZ_EMAIL\")
+#+PROPERTY: header-args:python+ :var entrez_api_key=(getenv \"ENTREZ_API_KEY\")
+# SHELL SETUP
+#+PROPERTY: header-args:sh :var python_venv=\"papers_stats_env_default\"
+
+# R Setup
+#+begin_src R :exports none
+knitr::opts_chunk\$set(echo = TRUE)
+#+end_src
+
+# Python Virtual Environment Setup
+#+begin_src sh
+# trap errors
+trap 'echo \"Error at line \$LINENO\"; exit 1' ERR
+# Ensure the environments directory exists
+cd \"C:/Users/raom2/Envs\"
+# Check Python version
+python -c \"import sys; assert sys.version_info >= (3, 8), 'Python 3.8 or higher is required.'\"
+# Upgrade pip
+python.exe -m pip install --upgrade pip >/dev/null 2>&1
+# Create a new Python virtual environment (venv) if it doesn't exist
+if [ ! -d \"\${python_venv}\" ]; then
+    python -m venv \"\${python_venv}\"
+fi
+# Activate the new Python venv
+source \"\${python_venv}/Scripts/activate\"
+# Install the required packages into the new Python venv
+if [ -f requirements.txt ]; then
+    pip install -r requirements.txt > \"\${python_venv}\".log 2>&1
+else
+    pip install biopython requests pandas matplotlib seaborn squarify wordcloud > \"\${python_venv}\".log 2>&1
+fi
+# List the installed packages
+python -m pip list
+#+end_src
+

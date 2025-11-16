@@ -1,0 +1,12 @@
+# key: #errorkey
+# name: #errorkey_python_while_try_except
+# --
+def func1():
+  try:
+    some_dict = {}
+    print(some_dict["a_key"])  # Key does not exist
+  except KeyError as ex:
+    print("KeyError was caught!")
+    raise KeyError
+$0
+func1()

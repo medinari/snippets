@@ -1,0 +1,5 @@
+# -*- mode: snippet -*-
+# name: #pythonproperty__org_property_header_args_python_results_output_silent
+# key: #pythonproperty
+# --
+#+PROPERTY: header-args:python :results output silent

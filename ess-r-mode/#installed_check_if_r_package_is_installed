@@ -1,0 +1,5 @@
+# -*- mode: snippet -*-
+# name: #installed_check_if_r_package_is_installed
+# key: #installed
+# --
+"${1:package_name}" %in% rownames(installed.packages())

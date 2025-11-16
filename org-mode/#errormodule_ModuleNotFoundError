@@ -1,0 +1,13 @@
+# -*- mode: snippet -*-
+# name: #errormodule_ModuleNotFoundError
+# key: #errormodule
+# --
+def func1():
+  try:
+    with open("nonexistent_file.txt", "r") as file:
+      content = file.read()  # File does not exist
+  except FileNotFoundError as ex:
+    print("FileNotFoundError was caught!")
+    raise FileNotFoundError
+$0
+func1()

@@ -1,0 +1,5 @@
+# -*- mode: snippet -*-
+# name: #pythonsession__org_property_python_header_session
+# key: #pythonsession
+# --
+#+PROPERTY: header-args:python :session mysession

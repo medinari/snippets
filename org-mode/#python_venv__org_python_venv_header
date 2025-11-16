@@ -1,0 +1,11 @@
+# -*- mode: snippet -*-
+# name: #python_venv
+# key: #python_venv
+# --
+#+begin_src python :session ${1:session_name} :results output :preamble (pyvenv-activate "`(let* ((base my-python-venv-root)
+                                        (venvs (seq-remove (lambda (d) (member d '("." "..")))
+                                                           (directory-files base)))
+                                        (choice (yas-choose-value venvs)))
+                                   (concat base choice))`")
+$0
+#+end_src

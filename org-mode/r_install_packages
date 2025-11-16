@@ -1,0 +1,9 @@
+# -*- mode: snippet -*-
+# name: r_install_packages 
+# key: #r_install
+# --
+#+begin_src R :results output
+options(repos = c(CRAN = \"https://cloud.r-project.org\"))
+dir.create(Sys.getenv(\"R_LIBS_USER\"), recursive = TRUE, showWarnings = FALSE)
+install.packages(\"httr\", lib = Sys.getenv(\"R_LIBS_USER\"))
+#+end_src

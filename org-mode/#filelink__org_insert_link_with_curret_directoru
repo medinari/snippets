@@ -1,0 +1,6 @@
+# key: #dir
+# name: #dir__org_insert_curret_directory
+# --
+\"`(file-name-as-directory (if buffer-file-name
+                            (file-name-directory (buffer-file-name))
+                          default-directory))`$0\"

@@ -1,0 +1,13 @@
+# -*- mode: snippet -*-
+# name: #errorvalue_error
+# key: #errorvalue
+# --
+# right datatype but wrong value
+def func1():
+  try:
+    number = int("not_a_number")  # Invalid value for int conversion
+  except ValueError as ex:
+    print("ValueError was caught!")
+    raise ValueError
+$0
+func1()

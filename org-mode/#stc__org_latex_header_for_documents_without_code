@@ -1,0 +1,14 @@
+# -*- mode: snippet -*-
+# name: #stc__org_latex_header_for_documents_without_code 
+# key: #stc
+# --
+# DOCUMENT GLOBAL OPTIONS
+#+OPTIONS: title:nil date:nil author:nil email:nil creator:nil
+# TABLE OF CONTENTS SETTING
+#+OPTIONS: toc:nil num:nil
+# ADVANCED FORMATING
+#+OPTIONS: raw:nil preamble:t postamble:t tags:nil
+# LATEX SETUP
+#+SETUPFILE: d:/Projects/latex-themes/global/theme-basic4_bullet_list_improved.org
+#+SETUPFILE: d:/Projects/latex-themes/code-specific/code-theme4.org
+#+LATEX_COMPILER: xelatex

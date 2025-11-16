@@ -1,0 +1,5 @@
+# -*- mode: snippet -*-
+# name: #p_python_print_with_parens
+# key: #p
+# --
+print($0)

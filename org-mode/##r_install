@@ -1,0 +1,5 @@
+# -*- mode: snippet -*-
+# name: ##r_install
+# key: ##r_install
+# --
+if (!require("$1", quietly = TRUE)) install.packages("$1")$0
